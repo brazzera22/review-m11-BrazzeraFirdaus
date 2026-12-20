@@ -54,7 +54,9 @@ Model yang sangat akurat di laboratorium belum tentu bagus di dunia nyata. Untuk
 
 **Notebook yang dicoba:** (contoh) notebook klasifikasi PlantVillage dengan CNN di Google Colab.
 
-*(Di sini mahasiswa menempelkan screenshot hasil, misalnya grafik akurasi atau contoh prediksi.)*
+<img width="1255" height="480" alt="image" src="https://github.com/user-attachments/assets/bf4a8c9c-25b6-49c6-8d00-e8603d40763e" />
+<img width="1517" height="441" alt="image" src="https://github.com/user-attachments/assets/37848523-3824-4802-bdb6-5421bdc67f83" />
+
 
 Contoh jika error:
 > Muncul `ModuleNotFoundError: No module named 'tensorflow_datasets'`. Saya menambahkan sel `!pip install tensorflow-datasets`, lalu menjalankan ulang notebook dari atas. Setelah itu notebook berjalan.
