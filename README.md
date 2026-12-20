@@ -1,8 +1,8 @@
 # Review Paper dan GitHub: Deteksi Penyakit Tanaman dari Foto Daun
 
 
-**Nama:** Contoh Mahasiswa  
-**NPM:** 00000000  
+**Nama:** Brazzera Firdaus
+**NPM:** 1052600009  
 **Mata kuliah:** Implementasi AI – Pertemuan 11
 
 ---
